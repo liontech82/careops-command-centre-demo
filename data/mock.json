@@ -1,0 +1,109 @@
+{
+  "provider": {
+    "name": "Brightway Homecare",
+    "weekLabel": "Week of Mon 9 Jun",
+    "riskLevel": "amber",
+    "riskTrend": "improving"
+  },
+  "modules": {
+    "staffReadiness": {
+      "title": "Staff readiness",
+      "icon": "ti-user-check",
+      "status": "red",
+      "headline": "2 red",
+      "summary": "Aisha M — missing 2nd reference. 3 amber files.",
+      "counts": { "red": 2, "amber": 3, "green": 7 },
+      "rows": [
+        { "status": "red", "initials": "AM", "name": "Aisha Mensah", "role": "Care Worker", "detail": "Missing 2nd reference — outstanding 11 days. File blocks new shifts.", "tag": "Blocked" },
+        { "status": "red", "initials": "DO", "name": "Daniel Okafor", "role": "Senior Carer", "detail": "DBS expired 3 days ago. Should not be on rota until renewed.", "tag": "Blocked" },
+        { "status": "amber", "initials": "PK", "name": "Priya Kaur", "role": "Care Worker", "detail": "Supervision note overdue — none recorded since Feb. Right-to-work present.", "tag": "Due soon" },
+        { "status": "amber", "initials": "TF", "name": "Tomasz Filipek", "role": "Care Worker", "detail": "Right-to-work recheck due in 18 days. Everything else complete.", "tag": "Due soon" },
+        { "status": "amber", "initials": "GN", "name": "Grace Nyathi", "role": "Coordinator", "detail": "Induction sign-off not uploaded — started 6 weeks ago.", "tag": "Due soon" }
+      ],
+      "footnote": "7 staff complete — files have references, right-to-work, DBS, induction and an in-date supervision. No action needed."
+    },
+    "trainingDbs": {
+      "title": "Training & DBS expiry",
+      "icon": "ti-id-badge-2",
+      "status": "red",
+      "headline": "1 expired",
+      "summary": "D. Okafor DBS expired. 3 training items due ≤30 days.",
+      "counts": { "red": 1, "amber": 3, "green": 9 },
+      "rows": [
+        { "status": "red", "initials": "DO", "name": "Daniel Okafor", "role": "DBS", "detail": "DBS expired 3 days ago (08 Jun). Renewal not started.", "tag": "Expired" },
+        { "status": "amber", "initials": "AM", "name": "Aisha Mensah", "role": "Moving & Handling", "detail": "Expires in 12 days (25 Jun). Not yet booked.", "tag": "≤30 days" },
+        { "status": "amber", "initials": "RB", "name": "Ruth Banda", "role": "Safeguarding", "detail": "Expires in 21 days (04 Jul). Not yet booked.", "tag": "≤30 days" },
+        { "status": "amber", "initials": "SH", "name": "Sam Holt", "role": "Medication", "detail": "Expires in 28 days (11 Jul). Refresher available online.", "tag": "≤30 days" }
+      ],
+      "footnote": "9 staff have all mandatory training and DBS in date. No action needed."
+    },
+    "rotaGaps": {
+      "title": "Rota gaps (7 days)",
+      "icon": "ti-calendar-event",
+      "status": "amber",
+      "headline": "2 gaps",
+      "summary": "Tue 20:00 & Sat 08:00 unfilled.",
+      "counts": { "red": 0, "amber": 2, "green": 40 },
+      "rows": [
+        { "status": "amber", "initials": "T", "name": "Tuesday 20:00 — 08:00", "role": "Waking night, Oakfield run", "detail": "Unfilled. 1 carer needed. Shift in 3 days.", "tag": "Open" },
+        { "status": "amber", "initials": "S", "name": "Saturday 08:00 — 14:00", "role": "Morning calls, Town run", "detail": "Unfilled. 1 carer needed. Shift in 5 days.", "tag": "Open" }
+      ],
+      "footnote": "40 shifts in the next 7 days are covered and confirmed. Daniel Okafor's expired DBS removes him from cover — review before assigning."
+    },
+    "missedEnquiries": {
+      "title": "Missed enquiries",
+      "icon": "ti-phone-call",
+      "status": "red",
+      "headline": "2 unanswered",
+      "summary": "Mrs Patel 26h old. 1 private enquiry lost this week.",
+      "counts": { "red": 2, "amber": 1, "green": 4 },
+      "rows": [
+        { "status": "red", "initials": "P", "name": "Mrs Patel", "role": "Private · Phone", "detail": "Enquiry 26h old, no response. Daughter seeking 2 daily calls for father.", "tag": "Unanswered" },
+        { "status": "red", "initials": "W", "name": "Website form", "role": "Private · Web", "detail": "Submitted 31h ago, no response. Live-in care enquiry.", "tag": "Unanswered" },
+        { "status": "amber", "initials": "B", "name": "Mr Boateng", "role": "Private · Email", "detail": "Replied, awaiting call-back to book assessment.", "tag": "In progress" },
+        { "status": "lost", "initials": "L", "name": "Lost — self-funded", "role": "Private · Phone", "detail": "Enquiry 6 days ago, never called back. Went to another provider. Est. value £1,800/mo.", "tag": "Lost" }
+      ],
+      "footnote": "Every enquiry — phone, website, email — lands here with a clock on it. Unanswered private enquiries are paying clients walking to someone else."
+    },
+    "recruitment": {
+      "title": "Recruitment",
+      "icon": "ti-users",
+      "status": "amber",
+      "headline": "1 stuck",
+      "summary": "J. Bello 9 days at Offer. 5 applicants live.",
+      "counts": { "red": 0, "amber": 1, "green": 4 },
+      "rows": [
+        { "status": "amber", "initials": "JB", "name": "Joy Bello", "role": "Offer · 9 days", "detail": "Offer made, no response chased. Risk of going cold.", "tag": "Stuck" },
+        { "status": "green", "initials": "MA", "name": "Mohammed Ali", "role": "Onboarding · 2 days", "detail": "References requested, induction being booked.", "tag": "On track" },
+        { "status": "green", "initials": "CE", "name": "Chloe Evans", "role": "Interview · 1 day", "detail": "Interview scheduled Thursday.", "tag": "On track" },
+        { "status": "green", "initials": "FN", "name": "Femi Nwosu", "role": "Applied · 3 days", "detail": "Application received, screening pending.", "tag": "On track" },
+        { "status": "green", "initials": "HS", "name": "Hannah Stone", "role": "Applied · 1 day", "detail": "Application received, screening pending.", "tag": "On track" }
+      ],
+      "footnote": "Applicants go cold when nobody tracks where each one is. Convert who you already have before re-advertising."
+    },
+    "compliance": {
+      "title": "Compliance evidence",
+      "icon": "ti-folder",
+      "status": "amber",
+      "headline": "1 out of date",
+      "summary": "No fire drill record in 6 months.",
+      "counts": { "red": 0, "amber": 1, "green": 6 },
+      "rows": [
+        { "status": "amber", "initials": "F", "name": "Fire safety", "role": "Fire drill record", "detail": "No drill recorded in 6 months. Latest evidence: 09 Dec.", "tag": "Out of date" },
+        { "status": "green", "initials": "M", "name": "Medication audit", "role": "Monthly MAR audit", "detail": "Latest: 02 Jun. In date.", "tag": "Current" },
+        { "status": "green", "initials": "C", "name": "Care plans", "role": "Reviewed within 12 months", "detail": "All current clients reviewed. In date.", "tag": "Current" },
+        { "status": "green", "initials": "S", "name": "Supervisions", "role": "Staff supervision log", "detail": "Latest cycle complete bar Priya Kaur (see Staff readiness).", "tag": "Current" },
+        { "status": "green", "initials": "P", "name": "Policies", "role": "Policy review dates", "detail": "All policies in review window.", "tag": "Current" },
+        { "status": "green", "initials": "I", "name": "Infection control", "role": "IPC audit", "detail": "Latest: 20 May. In date.", "tag": "Current" }
+      ],
+      "footnote": "Shows whether evidence is present and recent — not a judgement on quality and not a CQC outcome. It just means you can find it fast."
+    }
+  },
+  "actionPlan": [
+    { "priority": 1, "status": "red", "text": "Call back Mrs Patel — private enquiry 26h old", "due": "Today" },
+    { "priority": 2, "status": "red", "text": "Remove D. Okafor from rota until DBS renewed", "due": "Today" },
+    { "priority": 3, "status": "red", "text": "Chase Aisha M's 2nd reference — file blocked", "due": "Today" },
+    { "priority": 4, "status": "amber", "text": "Fill Tue 20:00 & Sat 08:00 shifts", "due": "This week" },
+    { "priority": 5, "status": "amber", "text": "Move J. Bello from Offer to Onboarding (9 days stuck)", "due": "This week" }
+  ]
+}
